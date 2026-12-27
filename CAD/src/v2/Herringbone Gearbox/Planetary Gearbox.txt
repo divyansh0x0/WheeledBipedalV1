@@ -1,0 +1,15 @@
+﻿"Ring Teeth"= 100
+"Sun Teeth"= 26
+"Module"= 1
+"Addendum"= 1 * "Module"
+"Dedendum"= 1.25 * "Module"
+"Pressure Angle"= 20
+"Base Circle Coefficient"= cos ( "Pressure Angle" )
+"r"= "Base Circle Coefficient" / 2 * "teeth count" * "Module"
+"theta"= 90 / "teeth count"
+"width"= 10mm
+"Helix Angle"= 20
+"Lead"= ( pi * "teeth count" * "Module" ) / tan ( "Helix Angle" )
+
+"Root Circle Dia"= "teeth count" * "Module" - "Dedendum" * 2
+"Base Circle Dia"= 2*"r"
