@@ -32,7 +32,7 @@ namespace Biped::Context {
     static Buzzer buzzer{};
     static FanController fan_controller{};
     static INA219Manager ina219_manager{};
-    static BatteryManager<10.6f, 12.6f, 98.0f, 31.8f> battery;
+    static BatteryManager battery;
     static ServoManager servo_manager{};
     static F411::MPU6050::MPU6050<F411::I2C2, F411::MPU6050::GyroScale::_250,
         F411::MPU6050::AccelScale::g2> mpu6050({

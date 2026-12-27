@@ -14,6 +14,27 @@ set(CMAKE_ASM_COMPILER arm-none-eabi-gcc)
 
 project(BipedalV1 CXX C ASM)
 
+# -----------------------------------------------------------------------------
+# GCC VERSION REQUIREMENT
+# -----------------------------------------------------------------------------
+
+set(MIN_GCC_VERSION "10.3.1")
+
+if(NOT CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    message(FATAL_ERROR
+            "GNU GCC is required. Detected: ${CMAKE_CXX_COMPILER_ID}"
+    )
+endif()
+
+if(CMAKE_CXX_COMPILER_VERSION VERSION_LESS "${MIN_GCC_VERSION}")
+    message(FATAL_ERROR
+            "GCC ${MIN_GCC_VERSION} or newer is required.\n"
+            "Detected: ${CMAKE_CXX_COMPILER_VERSION}\n"
+            "Compiler: ${CMAKE_CXX_COMPILER}"
+    )
+endif()
+
+message(STATUS "GCC version: ${CMAKE_CXX_COMPILER_VERSION} (minimum: ${MIN_GCC_VERSION})")
 # 3. SETTING C++ STANDARD
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
