@@ -1,6 +1,6 @@
-﻿"Ring Teeth"= 100
-"Sun Teeth"= 26
-"Module"= 1
+﻿"Ring Teeth"= 55
+"Sun Teeth"= 17
+"Module"= 1.5
 "Addendum"= 1 * "Module"
 "Dedendum"= 1.25 * "Module"
 "Pressure Angle"= 20
